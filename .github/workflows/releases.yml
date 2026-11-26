@@ -14,7 +14,7 @@ permissions:
   contents: write
 jobs:
   publish:
-    uses: kujolang/kennel/.github/workflows/publish-kennel-package.yml@8e128969f1bfa9914b9f6567b9efa56159d6ae13
+    uses: kujolang/kennel/.github/workflows/publish-kennel-package.yml@7c76eaee1791a5b618fa29df940398a1e9c32cbe
     with:
       package: ${{ inputs.package || '' }}
       release_id: ${{ inputs.release_id || '' }}

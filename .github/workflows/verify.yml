@@ -1,0 +1,42 @@
+name: Verify registry snapshot
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          repository: kujolang/kennel
+          ref: 71cbfd08abf2725d4df17fdfea3c7b6eeb836cd3
+          path: publisher
+          persist-credentials: false
+      - name: Install the publisher runtime
+        id: runtime
+        uses: kujolang/kujo/.github/actions/setup-kujo@549bdb4d5aa8edc60a83c81bf3be4b1c688ad3e1
+        with:
+          version: v1.8.2
+      - name: Verify all immutable artifacts and generated pages
+        shell: bash
+        env:
+          KUJO_BIN: ${{ steps.runtime.outputs.kujo-path }}
+          KUJO_MODULE_PATH: ${{ github.workspace }}/publisher
+        run: |
+          "$KUJO_BIN" run publisher/scripts/registry/generate_registry.kujo --interpreter --isolated-imports -- registry
+          git diff --exit-code -- registry
+          untracked="$(git ls-files --others --exclude-standard -- registry)"
+          if [[ -n "$untracked" ]]; then
+            printf 'Untracked generated registry files:\n%s\n' "$untracked" >&2
+            exit 1
+          fi

@@ -76,16 +76,29 @@ The public shell downloader writes verified bytes, and the standalone native boo
 
 The earlier homepage and getting-started refresh identified published Kujo 1.6.0 native and npm artifacts across five runtime targets. Kennel 1.1.0 still requires Kujo 1.4.0 or newer, and its native bootstrap remains macOS/Linux only. Runtime releases do not rewrite registry package versions or stabilize experimental participant SDKs. Mutable pages were regenerated with the pinned central publisher; immutable version metadata and archives are unchanged.
 
-## Kujo 1.8.2 runtime guidance
+## Runtime guidance and snapshot verification
 
-The current runtime recommendation is Kujo 1.8.2. Mutable pages are regenerated
-from the reviewed central publisher; scheduled reconciliation pins the same
-guidance. Package archive bytes, exact version metadata, provenance and the
-Kennel runtime minimum are unchanged. Regeneration also carries the publisher's
-existing canonical directory URLs and responsive showcase image style.
+The landing and getting-started pages link to the
+[Kujo installation guide](https://docs.kujolang.ai/install/) for the current
+consumer runtime. Kennel still requires Kujo 1.4.0 or newer. The reconciliation
+workflow and the read-only snapshot check use a checksum-verified Kujo 1.8.2
+publisher runtime and a reviewed publisher source commit.
 
-The reviewed reconciliation workflow uses the checksum-verified Kujo 1.8.2
-runtime and a separately pinned publisher source revision.
+Regenerate the mutable files from the repository root with an isolated
+checkout of that publisher:
+
+```bash
+KUJO_MODULE_PATH=/absolute/path/to/kennel \
+  kujo run /absolute/path/to/kennel/scripts/registry/generate_registry.kujo \
+  --interpreter --isolated-imports -- registry
+git diff --exit-code -- registry
+```
+
+The generator audits archive, provenance and exact version metadata before
+writing the projections. The snapshot workflow repeats this verification on
+pull requests and pushes. When promoting a publisher, update both the
+reconciliation workflow's reusable pin and the snapshot workflow's matching
+source pin.
 
 ## Kujo Hermes 0.1.0 — external installation
 
