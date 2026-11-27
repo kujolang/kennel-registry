@@ -144,3 +144,12 @@ Reviewed November 10, 2026: [Kujo Hermes](https://docs.kujolang.ai/tools/kujo-he
 ### Software Factory
 
 Software Factory 0.2.0 is a standalone Node application with a locked Git and npm setup and separate rootless Workcell requirements. Its release is linked from Getting Started. Keep it out of the official package inventory and native Kennel installation profiles.
+
+## SiteKit 1.2.0 source projection
+
+The published SiteKit 1.2.0 release (`443798459`) uses the reviewed source
+commit `74cff7b73f2f21d658fc0219ac7f4d44f7f93efd`. Its tagged `package.json`
+identifies version 1.2.0 and the source is MIT-licensed. Kennel applies the same
+commit-pinned source manifest used for earlier SiteKit packages. For the
+ready-to-vendor `dist/` bundle, use the archive and checksum from the
+[SiteKit release](https://github.com/kujolang/site-kit/releases/tag/v1.2.0).
