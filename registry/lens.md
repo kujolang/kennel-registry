@@ -4,14 +4,14 @@ Deterministic browser/visual QA tool for AI-built software. Gives agents eyes by
 
 Install: `kennel add lens`
 
-Latest stable: 1.1.1
+Latest stable: 1.2.0
 
-Versions: 1.1.1, 1.1.0
+Versions: 1.2.0, 1.1.1, 1.1.0
 
 Metadata: https://kennel.kujolang.ai/api/v1/packages/lens.json
 
-Provenance: https://kennel.kujolang.ai/packages/lens/1.1.1/provenance.json
+Provenance: https://kennel.kujolang.ai/packages/lens/1.2.0/provenance.json
 
-Archive SHA-256: deeee8f5e89a5debbb19624e90ea7cc9f88fee6547b9c1b031bcd54e09c667d9
+Archive SHA-256: 059669a1c199f2ed86a86c9236e1f076b915cade69d8ae70b5e5fe17873ef280
 
 Dependencies: {}
