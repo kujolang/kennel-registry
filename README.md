@@ -81,7 +81,7 @@ The earlier homepage and getting-started refresh identified published Kujo 1.6.0
 The landing and getting-started pages link to the
 [Kujo installation guide](https://docs.kujolang.ai/install/) for the current
 consumer runtime. Kennel still requires Kujo 1.4.0 or newer. The reconciliation
-workflow and the read-only snapshot check use a checksum-verified Kujo 1.8.2
+workflow and the read-only snapshot check use a checksum-verified Kujo 1.11.0
 publisher runtime and a reviewed publisher source commit.
 
 Regenerate the mutable files from the repository root with an isolated
