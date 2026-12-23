@@ -475,7 +475,9 @@
         "1.0.0": "245c24d0784cb2cfa1ba17ddf86e27be15e1946b",
         "1.1.0": "6d33c1b5f012ebd74ddd998e086c9d4b54881c00",
         "1.1.1": "f4a0ba0e6304cc99e3941f1dcfcad79aad7e02c7",
-        "1.2.0": "74cff7b73f2f21d658fc0219ac7f4d44f7f93efd"
+        "1.2.0": "74cff7b73f2f21d658fc0219ac7f4d44f7f93efd",
+        "1.3.0": "dec41e1fcca03b145272c6291a5c04049b7c59b6",
+        "1.3.1": "a2fb49ef869604e1c7bcecf43d9850e90f36d257"
       },
       "release_manifests": {
         "245c24d0784cb2cfa1ba17ddf86e27be15e1946b": {
@@ -503,6 +505,22 @@
           "entry": ""
         },
         "74cff7b73f2f21d658fc0219ac7f4d44f7f93efd": {
+          "source_manifest": null,
+          "source_manifest_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_package": "sitekit",
+          "description": "AI-readable, human-verifiable design system and component library for building accessible, semantic, token-driven websites and web interfaces.",
+          "license": "MIT",
+          "entry": ""
+        },
+        "dec41e1fcca03b145272c6291a5c04049b7c59b6": {
+          "source_manifest": null,
+          "source_manifest_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "source_package": "sitekit",
+          "description": "AI-readable, human-verifiable design system and component library for building accessible, semantic, token-driven websites and web interfaces.",
+          "license": "MIT",
+          "entry": ""
+        },
+        "a2fb49ef869604e1c7bcecf43d9850e90f36d257": {
           "source_manifest": null,
           "source_manifest_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "source_package": "sitekit",
