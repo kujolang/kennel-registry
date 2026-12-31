@@ -19,14 +19,14 @@ jobs:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
         with:
           repository: kujolang/kennel
-          ref: 71cbfd08abf2725d4df17fdfea3c7b6eeb836cd3
+          ref: a56e58d06c4ebb83705404d0f977b5f9b9e2ebd2
           path: publisher
           persist-credentials: false
       - name: Install the publisher runtime
         id: runtime
-        uses: kujolang/kujo/.github/actions/setup-kujo@82c79a67849d8b8c1ddf6998df3a64dea2c7aadc
+        uses: kujolang/kujo/.github/actions/setup-kujo@c664762ef0e364e5183209b72a74c165e0a252f7
         with:
-          version: v1.11.0
+          version: v1.12.0
       - name: Verify all immutable artifacts and generated pages
         shell: bash
         env:
