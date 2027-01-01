@@ -883,9 +883,13 @@
       "enabled": true,
       "category": "tooling",
       "backfill_release_ids": [
-        367141750
+        367141750,
+        399139383,
+        411003594,
+        420143575,
+        494008492
       ],
-      "enrolled_at": "2026-09-25T00:00:00Z",
+      "enrolled_at": "2027-01-01T07:30:00Z",
       "release_commits": {
         "1.0.0": "0020115a007efa4c99ea07704d796d2e6cafb6da"
       },

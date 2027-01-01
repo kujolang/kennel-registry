@@ -1,5 +1,9 @@
 # Ecosystem enrollment — updated 2026-09-13
 
+## SSG package boundary — 2027-01-01
+
+The [SSG 1.3.0 release](https://github.com/kujolang/ssg/releases/tag/v1.3.0) is GitHub-only. Its promotional media took the archive over the 8 MiB limit in [run 53107043325](https://github.com/kujolang/kennel-registry/actions/runs/53107043325). The SSG enrollment cutoff excludes that release from recurring publication. The backfill list retains all five published SSG releases through 1.2.2 by their original GitHub IDs. Later releases go through normal size and digest checks.
+
 ## Kujo OpenCode — 2026-10-18
 
 [Kujo OpenCode 0.2.0](https://github.com/kujolang/kujo-opencode/releases/tag/v0.2.0)
